@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: urbancool-config
+  namespace: urbancool
+data:
+  REDIS_URL: "redis://redis:6379/0"
+  FORTYGUARD_API_URL: "https://api.fortyguard.com"
+  JWT_ALGORITHM: "HS256"
+  JWT_EXPIRATION_MINUTES: "60"
+  USE_MOCK_FORTYGUARD: "true"
